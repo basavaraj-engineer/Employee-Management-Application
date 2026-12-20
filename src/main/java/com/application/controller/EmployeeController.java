@@ -27,7 +27,7 @@ public class EmployeeController {
 
     @PostMapping(value = "/saveemployee")
     public ResponseEntity<Map<String,Object>> createEmployee(@RequestBody Employee employee) {
-        log.info("Employee controller starting");
+        log.info("Employee controller Called");
         Employee savedEmployee = employeeService.createEmployee(employee);
 
         log.debug("Employee created successfully id {}", savedEmployee.getEmployee_id());
